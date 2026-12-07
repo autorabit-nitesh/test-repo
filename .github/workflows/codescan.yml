@@ -21,10 +21,10 @@ jobs:
         if: github.event_name == 'push' 
         uses: codescan-io/codescan-scanner-action@2.0
         with: 
-          codeScanUrl: https://vadev.codescan.io/
-          organization: vadev2609
-          projectKey: vadev-git-1
-          login: squ_00b4343adc09aac97af90602a6492df0f7651ede
+          codeScanUrl: https://staging.codescan.io/
+          organization: test-nitesh
+          projectKey: git-test-repo
+          login: squ_11ef3cb673cfc705f54180e5cfea7cbea042ce96
           failOnRedQualityGate: false 
           generateSarifFile: true
           args: | 
