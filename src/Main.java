@@ -14,7 +14,6 @@ public class Main {
             var fileToExtract = fileSystem.getPath(fileName);
             Files.copy(fileToExtract, outputFile);
             System.out.println("Hello, World!!!");
-            System.out.println("Hello, World!!!");
         }
     }
 }
