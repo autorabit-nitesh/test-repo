@@ -21,10 +21,10 @@ jobs:
         if: github.event_name == 'push' 
         uses: codescan-io/codescan-scanner-action@2.0
         with: 
-          codeScanUrl: https://preview.codescan.io/
-          organization: nkar
+          codeScanUrl: https://test.codescan.io
+          organization: billing-check
           projectKey: git-test-repo
-          login: squ_6e202e8f5c86bc80dff610ad292677b55169b95e
+          login: squ_49f4960a72d046b5146175e0a929fa4760a0359a
           failOnRedQualityGate: false 
           generateSarifFile: true
           args: | 
