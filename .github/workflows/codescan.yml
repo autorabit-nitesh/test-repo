@@ -26,7 +26,7 @@ jobs:
           projectKey: git-test-repo
           login: squ_49f4960a72d046b5146175e0a929fa4760a0359a
           failOnRedQualityGate: false 
-          generateSarifFile: true
+          generateSarifFile: false
           args: | 
             sonar.java.binaries=.
       - name: Run Codescan On PR 
